@@ -3,15 +3,15 @@
 **Subtlety & Assassination Rogue** 
 
 I play rogue at the highest level, make guides that explain *why* the rotation works,
-and now I help build the tools players use to review their logs.
+and now I'm trying to help build the tools players use to review their logs.
 
 ---
 
 ### 🎥 Guides
 
-- **[Subtlety Rogue Guide](https://www.youtube.com/watch?v=BYx_8f0XcLs)**: how Sub works and why every decision in a Dance window matters
+- **[Subtlety Rogue Guide](https://www.youtube.com/watch?v=BYx_8f0XcLs)**: how Sub works 
 - **[Assassination Rogue Guide](https://www.youtube.com/watch?v=Vl3wRNQThtQ)**: how Assa works
-- 📺 More on my channel: [YouTube](https://www.youtube.com/@LassitudeSZLA)
+- **[YouTube](https://www.youtube.com/@LassitudeSZLA)**: More on my channel!
 
 ### 🛠️ What I'm working on
 
