@@ -10,7 +10,7 @@ and now I help build the tools players use to review their logs.
 ### 🎥 Guides
 
 - **[Subtlety Rogue Guide](https://www.youtube.com/watch?v=BYx_8f0XcLs)**: how Sub works and why every decision in a Dance window matters
-- **]Assassination Rogue Guide*]*(https://www.youtube.com/watch?v=Vl3wRNQThtQ&t=1s): How Assa works
+- - **[Assassination Rogue Guide](https://www.youtube.com/watch?v=Vl3wRNQThtQ)**: how Assa works
 - 📺 More on my channel: [YouTube](https://www.youtube.com/@LassitudeSZLA)
 
 ### 🛠️ What I'm working on
