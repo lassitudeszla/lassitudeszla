@@ -22,7 +22,7 @@ so every Sub player can get a working log review.
 ### 📊 Logs & profiles
 
 - [Warcraft Logs](https://www.warcraftlogs.com/character/id/103594716)
-- 
+
 
 ---
 
