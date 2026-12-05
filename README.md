@@ -15,9 +15,7 @@ and now I'm trying to help build the tools players use to review their logs.
 
 ### 🛠️ What I'm working on
 
-**[WoWAnalyzer](https://github.com/WoWAnalyzer/WoWAnalyzer)**: Subtlety Rogue maintainer.
-Turning what I look for in hundreds of logs a month into automatic feedback,
-so every Sub player can get a working log review. 
+
 
 ### 📊 Logs & profiles
 
